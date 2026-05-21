@@ -52,7 +52,7 @@ export default function Projects() {
                 ))}
               </div>
 
-              <div className="flex items-center gap-4">
+              <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
                 <a
                   href={project.github}
                   target="_blank"
@@ -62,6 +62,9 @@ export default function Projects() {
                   <GithubIcon size={20} />
                   <span>View Source</span>
                 </a>
+                <span className="px-4 py-2 rounded-full border border-primary/30 text-primary text-sm font-medium bg-primary/10 flex items-center gap-2">
+                  🚧 Project in progress
+                </span>
               </div>
             </div>
             

@@ -11,7 +11,7 @@ export default function About() {
     {
       icon: <Brain className="w-8 h-8 text-secondary" />,
       title: "Specialization",
-      description: "Learning Generative AI at NIAT x Aurora with a focus on practical AI applications."
+      description: "Learning Generative AI at Aurora Deemed University collaborated with NIAT, with a focus on practical AI applications."
     },
     {
       icon: <Code2 className="w-8 h-8 text-purple-500" />,
